@@ -20,9 +20,6 @@ pygame.init()
 
 
 
-
-
-
 # Constants
 WIDTH, HEIGHT = 640, 640
 FPS = 60
