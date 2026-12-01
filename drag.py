@@ -4,8 +4,6 @@ import sys
 # Initialize Pygame
 pygame.init()
 
-
-
 # Constants
 WIDTH, HEIGHT = 640, 640
 FPS = 60
