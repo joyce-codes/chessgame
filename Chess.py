@@ -9,6 +9,19 @@ import cairosvg
 board = chess.Board()
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 def update_board():
     svg_data = chess.svg.board(board=board)
 
